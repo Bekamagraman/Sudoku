@@ -1,6 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-# Sudoku – Egérrel irányítható, hibajelzős, megoldás gombos magyar kiadás.
+
 
 import random as _sudoku_random
 import tkinter as _tk
